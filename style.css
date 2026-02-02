@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+}
+
+.screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+button {
+  padding: 14px 28px;
+  font-size: 18px;
+  border: none;
+  border-radius: 25px;
+  margin: 10px;
+  cursor: pointer;
+  background-color: white;
+  color: #ff4f8b;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.option {
+  width: 220px;
+}
+
+#buttonsBox {
+  position: relative;
+  height: 200px;
+  width: 300px;
+}
+
+#finalMsg {
+  margin-top: 20px;
+  font-size: 20px;
+}

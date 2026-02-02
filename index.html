@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine Surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- START SCREEN -->
+  <div id="startScreen" class="screen">
+    <h2>Hey there! Ready for a little surprise?</h2>
+    <button id="startButton">Start</button>
+  </div>
+
+  <!-- QUIZ SCREEN -->
+  <div id="quiz" class=" screen hidden">
+    <h2>Hey <span id="partnerName">Moni💗</span></h2>
+    <p id="question"></p>
+    <button class="option" onclick="checkAnswer(0)">Option 1</button>
+    <button class="option" onclick="checkAnswer(1)">Option 2</button>
+    <button class="option" onclick="checkAnswer(2)">Option 3</button>
+  </div>
+
+  <!-- FINAL SCREEN-->
+  <div id="result" class="screen hidden">
+    <h2>Just one more thing...</h2>
+    <p>With you, things feel easy🙈</p>
+    <p>Not perfect, not dramatic just real and that's what i love most.😉</p>
+    <p>I choose you, today and always.😘</p>
+  
+    <h3>Will you be my Girl?😎</h3>
+    
+  <div style="position:relative; height:200px;">
+    <button id="yesButton">Yes ❤️</button>
+    <button id="noButton">No ❌</button>
+  </div>
+<p id="FinalMsg"></p>
+  </div>
+
+  <!-- SCRIPT -->
+  <script src="script.js"></script>
+</body>
+</html>
